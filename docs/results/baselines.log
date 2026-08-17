@@ -1,0 +1,8 @@
+  fold 0: rf 0.9091 gnb 0.9269 bnb 0.7308 [12s]
+  fold 1: rf 0.9054 gnb 0.9393 bnb 0.7161 [14s]
+  fold 2: rf 0.9107 gnb 0.9286 bnb 0.7161 [11s]
+  fold 3: rf 0.9107 gnb 0.9232 bnb 0.7232 [12s]
+  fold 4: rf 0.9196 gnb 0.9018 bnb 0.7304 [11s]
+random_forest: 0.9111 +/- 0.0047
+gaussian_nb: 0.9240 +/- 0.0123
+bernoulli_nb: 0.7233 +/- 0.0065
