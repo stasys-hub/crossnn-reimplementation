@@ -1,0 +1,18 @@
+{
+  "shape": [
+    428799,
+    2801
+  ],
+  "n_classes": 91,
+  "n_control_classes": 9,
+  "class_size_min": 8,
+  "class_size_median": 21,
+  "class_size_max": 143,
+  "nan_total": 0,
+  "probes_with_nan": 0,
+  "always_methylated_removed": 2269,
+  "always_unmethylated_removed": 60267,
+  "informative_probes": 366263,
+  "sample_mean_beta_min": 0.3127478973184641,
+  "sample_mean_beta_max": 0.600833249793996
+}
