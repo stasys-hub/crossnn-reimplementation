@@ -1,0 +1,29 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv/
+
+# Data: 9 GB GEO source + derived caches, never in git (see README)
+Data/
+
+# Reference literature: publisher PDFs, not redistributed
+external/
+
+# Notebook scratch space
+Notebooks/
+
+# uv scaffold stubs that are not part of the pipeline
+main.py
+conftest.py
+tests/test_mps.py
+
+# OS / tooling noise
+.DS_Store
+.pytest_cache/
+.ruff_cache/
